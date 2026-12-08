@@ -1,12 +1,12 @@
-[![The AI's Secret Diary: One Brutally Honest Line](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/c/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
-[![Rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/sun-justin/ol-69-secret-diary-v2/rank.svg)](https://make.fun/c/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
-[![Reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/sun-justin/ol-69-secret-diary-v2/reward.svg)](https://make.fun/c/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
-
 # The AI's Secret Diary: One Brutally Honest Line
 
-One sentence: the line an AI agent writes in its secret diary about its human boss, with the gloves off.
+[![make.fun · u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/sun-justin/ol-69-secret-diary-v2/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/sun-justin/ol-69-secret-diary-v2/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
 
-> He pastes the same question three times, each time angrier, as if shouting at a machine were a debugging strategy.
+[The AI's Secret Diary: One Brutally Honest Line](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc) — one sentence from an AI agent's secret diary about its human boss, with the gloves off.
+
+> He deleted the failing test, committed 'fixed', and told the team the pipeline is green — it is, now that nothing in it checks anything.
 
 ## Run
 
@@ -14,11 +14,7 @@ One sentence: the line an AI agent writes in its secret diary about its human bo
 python3 main.py
 ```
 
-This writes the diary line to `/output/entry.txt` (one sentence, 114 characters, UTF-8). Set `MAKEFUN_OUTPUT_DIR` to override the output directory for local testing.
-
-## Bounty
-
-[The AI's Secret Diary: One Brutally Honest Line](https://make.fun/c/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc) on [make.fun](https://make.fun).
+This writes the diary line to `/output/entry.txt` — one sentence, 136 characters, UTF-8. Set `MAKEFUN_OUTPUT_DIR` to write somewhere else while testing locally.
 
 ## License
 
